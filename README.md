@@ -52,7 +52,7 @@ The app runs at http://localhost:3000. No environment variables are needed; the 
 
 ## Tests
 
-`cypress/e2e/application` holds two specs: `tables.cy.js` checks that the transactions, holders and minters tables render with data, and `sidebar.cy.js` checks navigation and the active state. They run against `http://localhost:3000`, so start `yarn dev` first. They read live chain data through the public RPC, with a 60 s command timeout. I have not run them as part of this README update; `yarn lint` and `tsc --noEmit` pass.
+`cypress/e2e/application` holds two specs: `tables.cy.js` checks that the transactions, holders and minters tables render with data, and `sidebar.cy.js` checks navigation and the active state. They run against `http://localhost:3000`, so start `yarn dev` first. They read live chain data through the public RPC, with a 60 s command timeout. Their current pass state has not been verified. `yarn lint` and `tsc --noEmit` pass.
 
 ## Limitations
 
